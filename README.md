@@ -68,3 +68,7 @@ uvicorn app.main:app --reload --host 0.0.0.0 --port 8000
 - API documentation: `http://localhost:8000/docs`
 
 ## 3. Video demo
+
+https://github.com/user-attachments/assets/2afaf792-ebd1-4484-9acf-d2a55c932759
+
+
