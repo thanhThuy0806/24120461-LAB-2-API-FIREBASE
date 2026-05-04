@@ -1,0 +1,187 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container chính cho Form */
+.auth-container {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Các ô nhập liệu */
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-sizing: border-box; /* Quan trọng để không bị tràn chiều rộng */
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+/* Nút bấm chính */
+button {
+  width: 100%;
+  background-color: #4a90e2;
+  color: white;
+  padding: 12px 20px;
+  margin: 15px 0 10px 0;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #357abd;
+}
+
+/* Nút quay lại (nút thứ 2) */
+/* button:nth-of-type(2) {
+  background-color: #6c757d;
+}
+
+button:nth-of-type(2):hover {
+  background-color: #5a6268;
+} */
+
+/* Dashboard List */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background: #fff;
+  margin-bottom: 5px;
+  padding: 10px;
+  border-radius: 4px;
+  border-left: 5px solid #4a90e2;
+  text-align: left;
+}
+
+/* DASHBOARD */
+
+.dashboard {
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.header h1 {
+  margin: 0;
+  color: #2d2d2d;
+}
+
+/* Logout */
+.logout-btn {
+  background-color: #4a90e2;
+  padding: 20px 4px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.logout-btn:hover {
+  background-color: #357abd;
+}
+
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.task-form input {
+  flex: 1;
+  background: #f1f3f5;
+  border: none;
+  border-radius: 10px;
+}
+
+.add-btn {
+  background-color: #4a90e2;
+  width: auto;
+  height: auto;
+}
+
+.add-btn:hover {
+  background-color: #357abd;
+}
+
+.task-list {
+  margin-top: 20px;
+}
+
+.task-item {
+  background: #f1f3f5;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.task-left input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+.task-left span {
+  font-size: 16px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #999;
+}
+
+.delete-btn {
+  background-color: #ff6b6b;
+  width: auto;
+  padding: 6px 12px;
+  font-size: 14px;
+}
+
+.delete-btn:hover {
+  background-color: #e05555;
+}

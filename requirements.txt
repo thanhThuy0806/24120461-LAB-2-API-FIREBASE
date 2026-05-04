@@ -1,0 +1,7 @@
+fastapi 
+uvicorn 
+firebase-admin 
+pydantic 
+python-multipart
+pyrebase4
+python-dotenv
